@@ -121,18 +121,17 @@ int main(){
 // +++     operator does not exist
 // i+=2    i=i+2
 
-#include<stdio.h>
-int main(){  
-    int a;
-    printf("enter a:");
-    scanf("%d",&a);
-    printf("%d\n",a);
-    printf("%d\n",a++);
-    printf("%d\n",a);
-    printf("%d\n",++a);
-    printf("%d\n",a--);
-    printf("%d\n",--a);
-}
+ 
+    int gk;
+    printf("enter gk:");
+    scanf("%d",&gk);
+    printf("%d\n",gk);
+    printf("%d\n",gk++);
+    printf("%d\n",gk);
+    printf("%d\n",++gk);
+    printf("%d\n",gk--);
+    printf("%d\n",--gk);
+
 
 
     
