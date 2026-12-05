@@ -115,6 +115,25 @@ int main(){
     }
     printf("--------------------------------------\n");
 
+    //  INCREMENT AND DECREMENT OPERATORS
+// i++     i is increased by 1
+// i--     i is decreased by 1
+// +++     operator does not exist
+// i+=2    i=i+2
+
+#include<stdio.h>
+int main(){  
+    int a;
+    printf("enter a:");
+    scanf("%d",&a);
+    printf("%d\n",a);
+    printf("%d\n",a++);
+    printf("%d\n",a);
+    printf("%d\n",++a);
+    printf("%d\n",a--);
+    printf("%d\n",--a);
+}
+
 
     
 }
